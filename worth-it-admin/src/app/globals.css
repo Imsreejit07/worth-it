@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39FF14;
+  --color-neon-green-glow: rgba(57, 255, 20, 0.4);
+  --color-dark-bg: #0a0a0a;
+  --color-card-bg: #111111;
+  --color-card-border: #222222;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-dark-bg)] text-white;
+  }
+}
+
+@layer utilities {
+  .glow-text {
+    text-shadow: 0 0 10px var(--color-neon-green-glow);
+  }
+  .glow-box {
+    box-shadow: 0 0 15px var(--color-neon-green-glow);
+  }
+}
